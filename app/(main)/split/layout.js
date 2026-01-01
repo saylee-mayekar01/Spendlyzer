@@ -1,0 +1,20 @@
+import React, { Suspense } from "react";
+import { BarLoader } from "react-spinners";
+import SplitPage from "./page";
+
+const DashboardLayout = () => {
+  return (
+    <div className="px-5">
+      {/* <h1 className="text-6xl font-bold gradient-title mb-5">Splits</h1> */}
+
+      {/* Split Page */}
+      <Suspense
+        fallback={<BarLoader className="mt-4" width={"100%"} color="#9333ea" />}
+      >
+        <SplitPage />
+      </Suspense>
+    </div>
+  );
+};
+
+export default DashboardLayout;
